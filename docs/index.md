@@ -91,7 +91,7 @@ Conference papers and journal submissions are listed on my resume site
 
 ### Source Code
 6-phase research pipeline
-[Explore Code](source-code/){ .nps-button }
+[Explore Code](source-code/index.md){ .nps-button }
 
 ## Dissertation Timeline
 
