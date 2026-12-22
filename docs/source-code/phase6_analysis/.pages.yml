@@ -1,10 +1,12 @@
 nav:
   - index.md
   - Main Analysis: analysis-v2.ipynb
-  - Question Difficulty Analysis: question-difficulty-analysis.ipynb
-  - Result Parsers: parsers.py
-  - Region Scatter Generator: gen_region_scatter.py
-  - Category Analysis: run_category_analysis.py
-  - Consolidated Bias Table: gen_consolidated_bias_table.py
-  - Objective 7 Artifacts: gen_obj7_artifacts.py
+  - Question Difficulty: question-difficulty-analysis.ipynb
+  - Scripts:
+      - Result Parsers: parsers.py
+      - Category Analysis: run_category_analysis.py
+      - Region Scatter Plot: gen_region_scatter.py
+      - Consolidated Bias Table: gen_consolidated_bias_table.py
+      - Objective 7 Artifacts: gen_obj7_artifacts.py
+  - Result Tables: output_v3
   - Anomalies: anomalies

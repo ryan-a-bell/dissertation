@@ -26,6 +26,11 @@ def write_md(path, content):
 PRESERVE_PATTERNS = {"index.md", ".pages.yml", "modality-evaluation-pipeline.jpg"}
 
 
+# CSVs above this size get a page but are left out of the search index, which
+# would otherwise be dominated by near-identical copies of the benchmark.
+SEARCH_EXCLUDE_BYTES = 500_000
+
+
 def load_docsignore():
     """Load exclusion patterns from src/.docsignore.
 
@@ -122,8 +127,11 @@ def copy_source_tree():
         # Handle different file types
         if src_path.suffix == '.csv':
             # Create CSV stub with relative link
+            front_matter = ""
+            if src_path.stat().st_size > SEARCH_EXCLUDE_BYTES:
+                front_matter = "---\nsearch:\n  exclude: true\n---\n\n"
             write_md(dest_path.with_suffix(".md"),
-                    f"# Preview of `{src_path.name}`\n\n{{{{ read_csv('./{src_path.name}') }}}}\n")
+                    f"{front_matter}# Preview of `{src_path.name}`\n\n{{{{ read_csv('./{src_path.name}') }}}}\n")
             # Copy the actual CSV file
             dest_path.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(src_path, dest_path)

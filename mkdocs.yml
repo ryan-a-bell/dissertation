@@ -15,9 +15,9 @@ theme:
     - search.highlight
     - content.code.copy
     - content.tabs.link
-    - toc.integrate
-    - navigation.sections
-    - navigation.expand
+    - toc.follow
+    - navigation.indexes
+    - navigation.footer
   palette:
     # Palette toggle for light mode
     - media: "(prefers-color-scheme: light)"
@@ -47,7 +47,9 @@ plugins:
   - social:
       cards: !ENV [CARDS, true]
   - glightbox
-  - awesome-pages
+  - awesome-pages:
+      # The plugin default is ".pages"; without this every .pages.yml is ignored
+      filename: .pages.yml
   - mkdocstrings:
       handlers:
         python:
@@ -55,6 +57,7 @@ plugins:
   - table-reader
   - mkdocs-jupyter:
       execute: false
+      ignore_h1_titles: true  # use the labels in .pages.yml, not each notebook's first heading
       # If you ever need to skip certain heavy/problematic notebooks:
       # execute_ignore:
       #   - "docs/path/to/*.ipynb"

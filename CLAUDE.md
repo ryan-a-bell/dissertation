@@ -115,13 +115,14 @@ The following directories contain finalized research outputs. Treat them as read
 
 ### Navigation (.pages.yml Hierarchy)
 
-Navigation is controlled by `mkdocs-awesome-pages-plugin`, which discovers `.pages.yml` files at each directory level. There are 8 `.pages.yml` files forming a hierarchy:
+Navigation is controlled by `mkdocs-awesome-pages-plugin`, which discovers `.pages.yml` files at each directory level. The plugin only reads these because `mkdocs.yml` sets `filename: .pages.yml` (its default is `.pages`). There are 9 forming a hierarchy:
 
 | File | Controls |
 |------|----------|
 | `docs/.pages.yml` | Top-level nav (Home, Key Findings, Analysis Gallery, metaeval, Source Code, Glossary) |
 | `docs/source-code/.pages.yml` | Phase listing (phases 1-6) |
 | `docs/source-code/phase[1-6]_*/.pages.yml` | Page ordering within each phase |
+| `docs/source-code/phase2_conversion/artifacts_mcq2osq/.pages.yml` | Labels for the Phase 2 output datasets |
 
 When adding a new page, update the relevant `.pages.yml` to control its position. Without an entry, pages sort alphabetically.
 
@@ -136,7 +137,7 @@ README.md             --> docs/index.md         (with adjusted links)
 ```
 
 Run via `make docs` or `make docs-serve`. The script handles special file types:
-- **CSV files**: generates a markdown stub using `{{ read_csv() }}` syntax
+- **CSV files**: generates a markdown stub using `{{ read_csv() }}` syntax (files over 500 KB are excluded from site search)
 - **PDF files**: generates a markdown stub with a download link
 - **Notebooks**: copied as-is (rendered by mkdocs-jupyter)
 - **Videos (.mp4)**: generates HTML5 embed with download link
@@ -200,7 +201,7 @@ Three CSS files provide layered styling:
 
 | File | Purpose | Lines |
 |------|---------|-------|
-| `docs/stylesheets/extra.css` | Mermaid diagrams, figure gallery grid, hero banner, phase nav | 261 |
+| `docs/stylesheets/extra.css` | Mermaid diagrams, figure gallery grid, hero banner | 207 |
 | `docs/stylesheets/nps_custom_css.css` | NPS brand colors (navy #003366, gold #FFD700), header/sidebar gradients, admonitions, dark mode | 431 |
 | `docs/stylesheets/modern_mkdocs_css.css` | Glassmorphism theme, gradient cards, animated backgrounds (currently unused) | 577 |
 
