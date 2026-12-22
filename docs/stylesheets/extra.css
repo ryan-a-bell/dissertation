@@ -194,6 +194,17 @@ pre.mermaid {
   border-color: var(--md-accent-fg-color, #4A90E2);
 }
 
+/* Download button on notebook and script pages */
+.md-typeset .source-download {
+  margin: 0 0 1rem 0;
+  text-align: right;
+}
+
+.md-typeset .source-download .md-button {
+  padding: 0.35em 1em;
+  font-size: 0.7rem;
+}
+
 /* Mobile responsiveness for Mermaid diagrams */
 @media (max-width: 768px) {
   .mermaid {

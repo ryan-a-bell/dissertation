@@ -10,10 +10,10 @@ Downloads the SysEngBench dataset from HuggingFace, performs initial data explor
 
 ## Pages
 
-| Page | Type | What it covers |
-|------|------|----------------|
-| [Benchmark Download and Analysis](1.1_benchmark_download_and_analysis.ipynb) | Notebook | Downloads dataset from HuggingFace, generates category distribution visualizations |
-| [SysEngBench Dataset Preview](sysengbench.md) | Dataset | Interactive table preview of all 1,144 MCQs with INCOSE categories |
+| Page | Type | Download | What it covers |
+|------|------|----------|----------------|
+| [Benchmark Download and Analysis](1.1_benchmark_download_and_analysis.ipynb) | Notebook | <a href="1.1_benchmark_download_and_analysis/1.1_benchmark_download_and_analysis.ipynb" download>.ipynb</a> | Downloads dataset from HuggingFace, generates category distribution visualizations |
+| [SysEngBench Dataset Preview](sysengbench.md) | Dataset | [.csv](sysengbench.csv) | Interactive table preview of all 1,144 MCQs with INCOSE categories |
 
 ??? note "File layout"
     ```

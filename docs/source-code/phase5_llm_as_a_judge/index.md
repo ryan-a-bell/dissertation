@@ -10,15 +10,15 @@ Uses LLM judges to evaluate OSQ responses with academically-validated rubrics th
 
 ## Pages
 
-| Page | Type | What it covers |
-|------|------|----------------|
-| [LLM Judge](llm-judge.ipynb) | Notebook | Prompt variants (scores-only and scores+justification), parallelized execution, retry logic |
-| [Judge Parser](llm-judge-parser.ipynb) | Notebook | Strips markdown code fences from judge JSON, re-parses fields, validates output |
-| [RunPod Automated Judging](llm-judge-runpod-auto-v2.ipynb) | Notebook | Automated pod orchestration with resumption strategy |
-| [RunPod Manual Judging](llm-judge-runpod-manual.ipynb) | Notebook | Detailed 24-step walkthrough for manual pod-based judging |
-| [Judge Automation Script](llm_judge_automation.py) | Script | `AutomationSession` class for SSH-based pod management |
-| [Academic Rubric Background](llm-as-a-judge-from-academia.md) | Notes | Three prompt designs grounded in LLM-Eval, G-Eval, and AlpacaEval literature |
-| [Judged Outputs](sysengbench-osq-llm-judge/index.md) | Notes | Per-model JSONL files with judge scores across binary, multi-dimensional, and G-Eval approaches |
+| Page | Type | Download | What it covers |
+|------|------|----------|----------------|
+| [LLM Judge](llm-judge.ipynb) | Notebook | <a href="llm-judge/llm-judge.ipynb" download>.ipynb</a> | Prompt variants (scores-only and scores+justification), parallelized execution, retry logic |
+| [Judge Parser](llm-judge-parser.ipynb) | Notebook | <a href="llm-judge-parser/llm-judge-parser.ipynb" download>.ipynb</a> | Strips markdown code fences from judge JSON, re-parses fields, validates output |
+| [RunPod Automated Judging](llm-judge-runpod-auto-v2.ipynb) | Notebook | <a href="llm-judge-runpod-auto-v2/llm-judge-runpod-auto-v2.ipynb" download>.ipynb</a> | Automated pod orchestration with resumption strategy |
+| [RunPod Manual Judging](llm-judge-runpod-manual.ipynb) | Notebook | <a href="llm-judge-runpod-manual/llm-judge-runpod-manual.ipynb" download>.ipynb</a> | Detailed 24-step walkthrough for manual pod-based judging |
+| [Judge Automation Script](llm_judge_automation.py) | Script | <a href="llm_judge_automation/llm_judge_automation.py" download>.py</a> | `AutomationSession` class for SSH-based pod management |
+| [Academic Rubric Background](llm-as-a-judge-from-academia.md) | Notes |  | Three prompt designs grounded in LLM-Eval, G-Eval, and AlpacaEval literature |
+| [Judged Outputs](sysengbench-osq-llm-judge/index.md) | Notes |  | Per-model JSONL files with judge scores across binary, multi-dimensional, and G-Eval approaches |
 
 ??? note "File layout"
     ```

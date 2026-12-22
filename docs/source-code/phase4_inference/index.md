@@ -10,12 +10,12 @@ Runs LLM inference on all benchmark variants using multiple execution environmen
 
 ## Pages
 
-| Page | Type | What it covers |
-|------|------|----------------|
-| [Proprietary API Inference](proprietary-manual.ipynb) | Notebook | OpenRouter integration, monkey-patched lm-eval adapter, batch evaluations |
-| [RunPod Automated](runpod-auto-multiple-pods-cli.ipynb) | Notebook | Parallel pod orchestration, status tracking, automated result collection |
-| [RunPod Manual (VM)](runpod-manual-on-vm.ipynb) | Notebook | Step-by-step pod setup, Ollama installation, model pulling, lm-eval execution |
-| [RunPod Remote Control](runpod-manual-remote-control.ipynb) | Notebook | Programmatic pod creation, SSH provisioning, SCP result retrieval |
+| Page | Type | Download | What it covers |
+|------|------|----------|----------------|
+| [Proprietary API Inference](proprietary-manual.ipynb) | Notebook | <a href="proprietary-manual/proprietary-manual.ipynb" download>.ipynb</a> | OpenRouter integration, monkey-patched lm-eval adapter, batch evaluations |
+| [RunPod Automated](runpod-auto-multiple-pods-cli.ipynb) | Notebook | <a href="runpod-auto-multiple-pods-cli/runpod-auto-multiple-pods-cli.ipynb" download>.ipynb</a> | Parallel pod orchestration, status tracking, automated result collection |
+| [RunPod Manual (VM)](runpod-manual-on-vm.ipynb) | Notebook | <a href="runpod-manual-on-vm/runpod-manual-on-vm.ipynb" download>.ipynb</a> | Step-by-step pod setup, Ollama installation, model pulling, lm-eval execution |
+| [RunPod Remote Control](runpod-manual-remote-control.ipynb) | Notebook | <a href="runpod-manual-remote-control/runpod-manual-remote-control.ipynb" download>.ipynb</a> | Programmatic pod creation, SSH provisioning, SCP result retrieval |
 
 ??? note "File layout"
     ```

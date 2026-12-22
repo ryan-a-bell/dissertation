@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{# Download button on pages rendered from a notebook or script. The file is
+   published beside the page by mkdocs-jupyter (include_source: true). #}
+{% block content %}
+  {% if page.nb_url %}
+    {% set source_name = page.file.src_uri.split("/") | last %}
+    <p class="source-download">
+      <a class="md-button" href="{{ source_name | urlencode }}" download>
+        Download {{ "notebook" if source_name.endswith(".ipynb") else "script" }}
+      </a>
+    </p>
+  {% endif %}
+  {{ super() }}
+{% endblock %}

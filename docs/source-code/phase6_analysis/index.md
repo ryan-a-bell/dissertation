@@ -10,16 +10,16 @@ Aggregates results from all previous phases and performs comprehensive statistic
 
 ## Pages
 
-| Page | Type | What it covers |
-|------|------|----------------|
-| [Main Analysis](analysis-v2.ipynb) | Notebook | Position bias (chi-square, Friedman), inter-judge agreement, MCQ vs OSQ comparison, token analysis, INCOSE category heatmaps |
-| [Question Difficulty Analysis](question-difficulty-analysis.ipynb) | Notebook | Per-question failure rates, wrong-answer consensus, item discrimination, category concentration |
-| [Result Parsers](parsers.py) | Script | Functions to parse Phase 4 MCQ inference and Phase 5 judge outputs into DataFrames |
-| [Region Scatter Generator](gen_region_scatter.py) | Script | MCQ vs OSQ scatter plots by INCOSE category |
-| [Category Analysis](run_category_analysis.py) | Script | INCOSE category-level statistical analysis |
-| [Consolidated Bias Table](gen_consolidated_bias_table.py) | Script | Merged chi-square and Friedman results |
-| [Objective 7 Artifacts](gen_obj7_artifacts.py) | Script | Research artifacts for Objective 7 |
-| [Anomalies](anomalies/README.md) | Notes | Documented data issues (Claude Sonnet 4.5 missing scores) |
+| Page | Type | Download | What it covers |
+|------|------|----------|----------------|
+| [Main Analysis](analysis-v2.ipynb) | Notebook | <a href="analysis-v2/analysis-v2.ipynb" download>.ipynb</a> | Position bias (chi-square, Friedman), inter-judge agreement, MCQ vs OSQ comparison, token analysis, INCOSE category heatmaps |
+| [Question Difficulty Analysis](question-difficulty-analysis.ipynb) | Notebook | <a href="question-difficulty-analysis/question-difficulty-analysis.ipynb" download>.ipynb</a> | Per-question failure rates, wrong-answer consensus, item discrimination, category concentration |
+| [Result Parsers](parsers.py) | Script | <a href="parsers/parsers.py" download>.py</a> | Functions to parse Phase 4 MCQ inference and Phase 5 judge outputs into DataFrames |
+| [Region Scatter Generator](gen_region_scatter.py) | Script | <a href="gen_region_scatter/gen_region_scatter.py" download>.py</a> | MCQ vs OSQ scatter plots by INCOSE category |
+| [Category Analysis](run_category_analysis.py) | Script | <a href="run_category_analysis/run_category_analysis.py" download>.py</a> | INCOSE category-level statistical analysis |
+| [Consolidated Bias Table](gen_consolidated_bias_table.py) | Script | <a href="gen_consolidated_bias_table/gen_consolidated_bias_table.py" download>.py</a> | Merged chi-square and Friedman results |
+| [Objective 7 Artifacts](gen_obj7_artifacts.py) | Script | <a href="gen_obj7_artifacts/gen_obj7_artifacts.py" download>.py</a> | Research artifacts for Objective 7 |
+| [Anomalies](anomalies/README.md) | Notes |  | Documented data issues (Claude Sonnet 4.5 missing scores) |
 
 ??? note "File layout"
     ```

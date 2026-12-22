@@ -10,13 +10,13 @@ Converts Multiple-Choice Questions to Open-ended Short-answer Questions using an
 
 ## Pages
 
-| Page | Type | What it covers |
-|------|------|----------------|
-| [MCQ to OSQ Conversion](2.1_Converting_MCQ_to_OSQ.ipynb) | Notebook | Classifier prompts, converter pipeline, suitability scoring, and output visualizations |
-| [Conversion Artifacts](artifacts_mcq2osq/README.md) | Notes | Output datasets with CSV previews |
-| [sysengbench_osq.csv](artifacts_mcq2osq/sysengbench_osq.md) | Dataset | Full output (includes unconverted rows) |
-| [sysengbench_osq_filtered.csv](artifacts_mcq2osq/sysengbench_osq_filtered.md) | Dataset | Filtered to 845 OSQs passing confidence threshold |
-| [test.csv](artifacts_mcq2osq/test.md) | Dataset | Renamed copy uploaded to [HuggingFace](https://huggingface.co/datasets/rabell/SysEngBench-OSQ) |
+| Page | Type | Download | What it covers |
+|------|------|----------|----------------|
+| [MCQ to OSQ Conversion](2.1_Converting_MCQ_to_OSQ.ipynb) | Notebook | <a href="2.1_Converting_MCQ_to_OSQ/2.1_Converting_MCQ_to_OSQ.ipynb" download>.ipynb</a> | Classifier prompts, converter pipeline, suitability scoring, and output visualizations |
+| [Conversion Artifacts](artifacts_mcq2osq/README.md) | Notes |  | Output datasets with CSV previews |
+| [sysengbench_osq.csv](artifacts_mcq2osq/sysengbench_osq.md) | Dataset | [.csv](artifacts_mcq2osq/sysengbench_osq.csv) | Full output (includes unconverted rows) |
+| [sysengbench_osq_filtered.csv](artifacts_mcq2osq/sysengbench_osq_filtered.md) | Dataset | [.csv](artifacts_mcq2osq/sysengbench_osq_filtered.csv) | Filtered to 845 OSQs passing confidence threshold |
+| [test.csv](artifacts_mcq2osq/test.md) | Dataset | [.csv](artifacts_mcq2osq/test.csv) | Renamed copy uploaded to [HuggingFace](https://huggingface.co/datasets/rabell/SysEngBench-OSQ) |
 
 ??? note "File layout"
     ```

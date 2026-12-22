@@ -5,8 +5,9 @@ site_author: "Ryan Bell"
 
 theme:
   name: material
-  logo: assets/nps-logo.jpg
-  favicon: assets/nps-logo.jpg
+  custom_dir: overrides
+  logo: assets/nps-logo.png
+  favicon: assets/nps-logo.png
   features:
     - navigation.tabs
     - navigation.path
@@ -57,6 +58,7 @@ plugins:
   - table-reader
   - mkdocs-jupyter:
       execute: false
+      include_source: true  # publish the original file next to each page for download
       ignore_h1_titles: true  # use the labels in .pages.yml, not each notebook's first heading
       # If you ever need to skip certain heavy/problematic notebooks:
       # execute_ignore:

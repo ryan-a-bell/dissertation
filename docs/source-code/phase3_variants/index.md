@@ -10,13 +10,13 @@ Creates four variants of the SysEngBench MCQ dataset by systematically shifting 
 
 ## Pages
 
-| Page | Type | What it covers |
-|------|------|----------------|
-| [MCQ Shift Golden Answer](3.1_MCQ_Shift_Golden.ipynb) | Notebook | Cyclic rotation of answer choices with verification checks |
-| [Variant A](sysengbench_a.md) | Dataset | All correct answers shifted to position A |
-| [Variant B](sysengbench_b.md) | Dataset | All correct answers shifted to position B |
-| [Variant C](sysengbench_c.md) | Dataset | All correct answers shifted to position C |
-| [Variant D](sysengbench_d.md) | Dataset | All correct answers shifted to position D |
+| Page | Type | Download | What it covers |
+|------|------|----------|----------------|
+| [MCQ Shift Golden Answer](3.1_MCQ_Shift_Golden.ipynb) | Notebook | <a href="3.1_MCQ_Shift_Golden/3.1_MCQ_Shift_Golden.ipynb" download>.ipynb</a> | Cyclic rotation of answer choices with verification checks |
+| [Variant A](sysengbench_a.md) | Dataset | [.csv](sysengbench_a.csv) | All correct answers shifted to position A |
+| [Variant B](sysengbench_b.md) | Dataset | [.csv](sysengbench_b.csv) | All correct answers shifted to position B |
+| [Variant C](sysengbench_c.md) | Dataset | [.csv](sysengbench_c.csv) | All correct answers shifted to position C |
+| [Variant D](sysengbench_d.md) | Dataset | [.csv](sysengbench_d.csv) | All correct answers shifted to position D |
 
 ??? note "File layout"
     ```
