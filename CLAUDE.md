@@ -202,7 +202,7 @@ Three CSS files provide layered styling:
 | File | Purpose | Lines |
 |------|---------|-------|
 | `docs/stylesheets/extra.css` | Mermaid diagrams, figure gallery grid, hero banner, download button | 218 |
-| `docs/stylesheets/nps_custom_css.css` | NPS brand colors (navy #003366, gold #FFD700), header/sidebar gradients, admonitions, dark mode | 431 |
+| `docs/stylesheets/nps_custom_css.css` | NPS brand colors (navy #003366, gold #FFD700), header/sidebar gradients, admonitions, dark mode | 438 |
 | `docs/stylesheets/modern_mkdocs_css.css` | Glassmorphism theme, gradient cards, animated backgrounds (currently unused) | 577 |
 
 `overrides/main.html` extends the Material template to add a download button to notebook and script pages.

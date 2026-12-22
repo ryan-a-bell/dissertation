@@ -65,6 +65,13 @@
   background: var(--md-accent-fg-color--transparent);
 }
 
+/* The right-hand table of contents sits on the page background, not the navy
+   gradient, so its heading needs the regular text color */
+.md-sidebar--secondary .md-nav__title {
+  background: none;
+  color: var(--md-default-fg-color);
+}
+
 /* Content area */
 .md-content__inner {
   background: white;
